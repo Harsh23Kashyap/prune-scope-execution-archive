@@ -1,0 +1,11 @@
+{
+  "passed": true,
+  "fresh_complete_repeat_byte_identical": {
+    "programs.json": true,
+    "outcomes.bin": true,
+    "source_cases.json": true,
+    "source_counterexamples.json": true,
+    "summary.json": true,
+    "TERMINAL.json": true
+  }
+}

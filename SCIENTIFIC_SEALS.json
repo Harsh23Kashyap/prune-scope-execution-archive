@@ -1,0 +1,15 @@
+{
+  "PROTOCOL.md": "3f1c72c8e6aed377c13dc6bb8296372df2d1c11366c1282b859c1e2fe0e62a18",
+  "INPUT_SPEC.json": "8137dedf049f0323d73bb9d99614d0f4a54f8914de954c06bfec5f8b14c92adb",
+  "requirements.txt": "68ad0db317f152c8ccff51c66b159ac26b3521bc744ff2cc29d40254669a9579",
+  "PREFLIGHT.json": "5a7a440e31bbba19791569a99b9dfc1d6d747f36d40c9ad9d534fe9d221c4574",
+  "scripts/model.py": "b5d7f6f1b697784aeb19ef36513926e47c1dbbc0477dbcc3e7724e0c45ca1787",
+  "scripts/collect.py": "321247b28d38ce4e0885dfcf3868916dcd69c4f91e78b770c12232ebe61855cf",
+  "scripts/check.py": "e1286e2e24313f345f32ebba603d36ef9d3c08d42d2fef72b1fa31f002f9254a",
+  "analysis/first/programs.json": "cd4f72b8f3d6ced09b73f48e5a46bd38ca5b69359addbd14a05b9371e9313925",
+  "analysis/first/outcomes.bin": "7927f209a39168ac63482176333d930a760c39e2adafa2e1701445c66e97ca7f",
+  "analysis/first/source_cases.json": "1bcb2d29a459160bd4da6902c425944408191fe127c4417d180b2608415691bb",
+  "analysis/first/source_counterexamples.json": "3115018d412ba0035917b5a05c60985132705a7e733837268abd98379ea70260",
+  "analysis/first/summary.json": "4172e47327606bc40f6fb86288e1f6ef103dd0c9d8cc61236c97e1c2616b040c",
+  "analysis/first/TERMINAL.json": "45082eae06a66ba2d7a3ac29675015e34acd5a706875f84a4f0ad6af000d2734"
+}

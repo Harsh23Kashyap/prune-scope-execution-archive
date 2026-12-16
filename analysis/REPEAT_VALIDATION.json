@@ -1,0 +1,9 @@
+{
+  "passed": true,
+  "independent_no_model_imports": true,
+  "programs_checked": 8448,
+  "interpretations_checked": 540672,
+  "source_dag_cases_checked": 2916,
+  "packed_outcomes_checked": 540672,
+  "all_summary_fields_recomputed": true
+}
