@@ -1,0 +1,125 @@
+{
+  "passed": true,
+  "registered_grid_outcomes_inspected": false,
+  "calibration_cost_count": 4,
+  "left": 64,
+  "right": 0,
+  "printed_source_fixture": {
+    "printed_guard_inclusive": true,
+    "full_trace": [
+      [
+        2,
+        5
+      ],
+      [
+        2,
+        4,
+        5
+      ],
+      [
+        2,
+        4,
+        5,
+        6
+      ],
+      [
+        2,
+        4,
+        5,
+        6,
+        8
+      ],
+      [
+        2,
+        4,
+        5,
+        6,
+        8,
+        10
+      ],
+      [
+        2,
+        4,
+        5,
+        6,
+        8,
+        10,
+        12
+      ],
+      [
+        2,
+        4,
+        5,
+        6,
+        8,
+        10,
+        12
+      ]
+    ],
+    "pushed_trace": [
+      [
+        5
+      ],
+      [
+        5
+      ]
+    ],
+    "full_final_max": 12,
+    "pushed_final_max": 5,
+    "scope": "Printed source guard"
+  },
+  "prose_matching_authored_variant": {
+    "printed_guard_inclusive": false,
+    "full_trace": [
+      [
+        2,
+        5
+      ],
+      [
+        2,
+        4,
+        5
+      ],
+      [
+        2,
+        4,
+        5,
+        6
+      ],
+      [
+        2,
+        4,
+        5,
+        6,
+        8
+      ],
+      [
+        2,
+        4,
+        5,
+        6,
+        8,
+        10
+      ],
+      [
+        2,
+        4,
+        5,
+        6,
+        8,
+        10
+      ]
+    ],
+    "pushed_trace": [
+      [
+        5
+      ],
+      [
+        5
+      ]
+    ],
+    "full_final_max": 10,
+    "pushed_final_max": 5,
+    "scope": "Authored strict-boundary variant matching prose"
+  }
+}
