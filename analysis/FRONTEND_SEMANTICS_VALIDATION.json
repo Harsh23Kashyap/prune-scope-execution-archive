@@ -1,0 +1,6 @@
+{
+  "passed": true,
+  "complete_program_control_round_trips": 8448,
+  "frontend_interpretations_source_matched": 540672,
+  "scope": "Closed six-atom semantics; native UI checks remain separate"
+}
