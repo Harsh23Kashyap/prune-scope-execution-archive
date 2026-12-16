@@ -7,5 +7,7 @@
   "no_gmail_used": true,
   "scope": "Saved-record text surname check; no claim about other unreported contact history",
   "current211_name_or_alias_hits": [],
-  "checked_after_nick_registration": true
+  "checked_after_nick_registration": true,
+  "original_contacted_records_checked": 294,
+  "campaign_records_checked": 211
 }
