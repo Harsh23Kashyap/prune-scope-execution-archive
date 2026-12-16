@@ -1,0 +1,20 @@
+[
+  {
+    "name": "faculty",
+    "url": "https://samueli.ucla.edu/people/carlo-zaniolo/",
+    "bytes": 99411,
+    "sha256": "45c5989192f83ba9b8b1d373c6c0abc190ce936629aa5b1793e541f0eabd3fb8"
+  },
+  {
+    "name": "personal",
+    "url": "https://web.cs.ucla.edu/~zaniolo/",
+    "bytes": 7364,
+    "sha256": "be2175acccfc9f60986fe9037dc45cb572fd63dcf6c7ac0c0f5fe06b0a3df980"
+  },
+  {
+    "name": "publication-index",
+    "url": "https://web.cs.ucla.edu/~zaniolo/papers/ZanioloPapers.html",
+    "bytes": 151392,
+    "sha256": "a86fc4c3d42e586e447cff3bcc1603ad307377eb57b1bdde7123c7e2a6b4d36f"
+  }
+]

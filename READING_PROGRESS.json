@@ -1,0 +1,52 @@
+{
+  "complete_selected_sources": true,
+  "main": {
+    "pdf": "sources/fixpoint-1707.05681v2.pdf",
+    "actual_pages": 20,
+    "layout_lines": 974,
+    "read_ranges": [
+      [
+        1,
+        330
+      ],
+      [
+        331,
+        660
+      ],
+      [
+        661,
+        974
+      ]
+    ],
+    "sections": "1–8, acknowledgements, full reference list, Appendices A–D",
+    "visual_pages": [
+      5,
+      8,
+      9,
+      12,
+      17,
+      18,
+      19,
+      20
+    ],
+    "figures": "A1/A2 andTableA1 visually inspected"
+  },
+  "follow_up": {
+    "pdf": "sources/extrema-2018.pdf",
+    "pages": 3,
+    "layout_lines": 176,
+    "read_ranges": [
+      [
+        1,
+        176
+      ]
+    ],
+    "visual_pages": [
+      3
+    ]
+  },
+  "external_references_read_in_full": false,
+  "mechanical_proof_certification": false,
+  "metadata_note": "arXiv comments say16pages but actualPDFhas20; template2003dates are not publication dates",
+  "transcription_note": "Printed Example11 allows12 underJ<=10; proseclaims10. Separate printed/prose-matching fixture will preserve this discrepancy, not silently change source."
+}

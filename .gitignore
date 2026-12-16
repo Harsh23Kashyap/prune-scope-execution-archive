@@ -1,0 +1,5 @@
+sources/
+__pycache__/
+_site/
+analysis/repeat/
+analysis/fresh/

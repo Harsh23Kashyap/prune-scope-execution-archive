@@ -1,0 +1,92 @@
+{
+  "schema": 1,
+  "groups": [
+    "A",
+    "B"
+  ],
+  "costs": [
+    0,
+    1,
+    2
+  ],
+  "maps_lexicographic_values": [
+    null,
+    0,
+    1,
+    2
+  ],
+  "edge_order": [
+    [
+      "A",
+      "A"
+    ],
+    [
+      "A",
+      "B"
+    ],
+    [
+      "B",
+      "A"
+    ],
+    [
+      "B",
+      "B"
+    ]
+  ],
+  "edge_masks": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15
+  ],
+  "seed_masks": [
+    0,
+    1,
+    33
+  ],
+  "extrema": [
+    "min",
+    "max"
+  ],
+  "unary_programs": 6144,
+  "binary_programs": 2304,
+  "all_programs": 8448,
+  "interpretations_per_program": 64,
+  "pair_states_per_program": 6,
+  "contextual_states_per_program": 24,
+  "binary_triggers": [
+    0,
+    1,
+    2
+  ],
+  "binary_target_groups": [
+    "A",
+    "B"
+  ],
+  "source_dag_nodes": 4,
+  "source_dag_forward_edge_values": [
+    null,
+    1,
+    2
+  ],
+  "source_dags": 729,
+  "source_cases": 2916,
+  "source_printed_example11_guard": "J <= 10 and J != 5; J1 = J+2",
+  "source_prose_matching_authored_variant": "J < 10 and J != 5; J1 = J+2",
+  "integer_only": true,
+  "no_sampling": true,
+  "general_datalog_certification": false,
+  "deals_performance_reproduction": false
+}

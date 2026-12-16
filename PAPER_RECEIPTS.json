@@ -1,0 +1,14 @@
+[
+  {
+    "name": "fixpoint-1707.05681v2",
+    "url": "https://arxiv.org/pdf/1707.05681v2",
+    "bytes": 342679,
+    "sha256": "3bc1d27448f09255601662cf0ff695ab044d7889eccaa0f8a534549bb28cf71f"
+  },
+  {
+    "name": "extrema-2018",
+    "url": "https://drops.dagstuhl.de/storage/01oasics/oasics-vol064-iclp2018/OASIcs.ICLP.2018.9/OASIcs.ICLP.2018.9.pdf",
+    "bytes": 308612,
+    "sha256": "d456b1227d5f163310f69ef5e9bbb013700cde35f984042242759069feebd7bb"
+  }
+]
