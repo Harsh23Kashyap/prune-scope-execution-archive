@@ -51,3 +51,8 @@ print(json.dumps({'passed': True, 'complete_program_metadata_rows_restored': len
                   'packed_interpretation_outcomes_source_equal': 540672,
                   'complete_lazy_source_cases': 2916, 'scientific_seals_unchanged': len(seals),
                   'data_sha256': sha}, indent=2))
+if (R/'site/index.html').exists():
+    app=hashlib.sha256((R/'site/app.mjs').read_bytes()).hexdigest()[:12]
+    engine=hashlib.sha256((R/'site/semantics.mjs').read_bytes()).hexdigest()[:12]
+    assert f'src="app.mjs?v={app}"' in (R/'site/index.html').read_text()
+    assert './semantics.mjs?v='+engine in (R/'site/app.mjs').read_text()
